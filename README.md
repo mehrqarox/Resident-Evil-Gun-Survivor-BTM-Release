@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/behind-the-mask.png" width="280" alt="Behind the Mask cover art">
+<img width="1472" height="741" alt="behind-the-mask png" src="https://github.com/user-attachments/assets/9ccef7b3-a8ae-4032-87a8-dadebf165b19" />
 </p>
 
 # Resident Evil: Gun Survivor — Behind the Mask
