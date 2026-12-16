@@ -82,6 +82,9 @@ For a reproducible problem, enable **Logging** in the launcher, repeat the steps
 - **Elisha Riedlinger** — Direct3D wrapper foundation.
 - **[Reikaz](https://www.legendsworld.net/webroot/phpBB3/viewtopic.php?p=86314)** — English translation.
 
-[Support development](https://www.paypal.com/paypalme/JACOBQAROONI)
+## Support
 
+BTM is free of charge, but if you'd like you can always [send a few bucks](https://www.paypal.com/ncp/payment/42LSXP22Z6YCQ) to support my work.
+
+## Disclaimer
 Behind the Mask is an independent, noncommercial fan project. It is not affiliated with or endorsed by Capcom. The original game and its trademarks belong to their respective owners. See the license and third-party notices included with the patch.
