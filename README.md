@@ -69,8 +69,9 @@ For a reproducible problem, enable **Logging** in the launcher, repeat the steps
 ## Screenshots and videos
 
 <p>
-  <img width="48%" alt="Title menu" src="https://github.com/user-attachments/assets/038a9ca5-dd65-47a1-9f53-f140348dbaf0">
-  <img width="48%" alt="Localized menu" src="https://github.com/user-attachments/assets/de7f31ee-8107-4075-95f1-b0cb42da0e8a">
+  <img width="962" height="752" alt="image" src="https://github.com/user-attachments/assets/85b15188-03e0-4c3f-bad7-ad3e86058275" />
+  <img width="48%" alt="Title menu (Arabic)" src="https://github.com/user-attachments/assets/9340366c-2298-45aa-a771-f09cf7161638" />
+  <img width="48%" alt="Title menu (Persian)" src="https://github.com/user-attachments/assets/c4678d44-6d47-4730-b0c8-7cc42d1f6313" />
 </p>
 
 [Development video 1](https://youtu.be/u___fNYwvH0) · [Development video 2](https://youtu.be/IuuDPHVQ1iY)
