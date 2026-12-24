@@ -6,7 +6,7 @@
 
 **Behind the Mask** is a community patch for the Chinese and Taiwanese Windows release of *Biohazard: Gun Survivor*. It brings the PC version closer to the original PlayStation game while adding support for modern displays, controllers and video playback.
 
-This is **Irrelevant to the other unreleased so called "Behind The Mask" project, the name is derived from a development name already in the files of the game and used internally, the full title is **Gun Survivor Behind The Mask**
+This is **Irrelevant** to the other unreleased so called "Behind The Mask" project, the name is derived from a development name already in the files of the game and used internally, the full title is **Gun Survivor Behind The Mask**
 
 [Download the latest stable release](https://github.com/mehrqarox/Resident-Evil-Gun-Survivor-BTM-Release/releases/latest) · [Version archive](#versions) · [Report an issue](https://github.com/mehrqarox/Resident-Evil-Gun-Survivor-BTM-Release/issues)
 
