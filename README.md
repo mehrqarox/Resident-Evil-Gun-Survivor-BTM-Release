@@ -78,6 +78,10 @@ For a reproducible problem, enable **Logging** in the launcher, repeat the steps
 
 [Development video 1](https://youtu.be/u___fNYwvH0) · [Development video 2](https://youtu.be/IuuDPHVQ1iY)
 
+<img width="1282" height="752" alt="image" src="https://github.com/user-attachments/assets/d172540b-a41d-4cb3-a096-294f368f9ca7" />
+<img width="1282" height="752" alt="image" src="https://github.com/user-attachments/assets/40b7e04a-92f2-4f54-9d79-deba3c552618" />
+
+
 ## Credits
 
 - **Jacob Qarooni** — Main maintainer. PC integration, menus, save system, controller support and localization.
